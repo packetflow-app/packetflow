@@ -14,7 +14,8 @@ void main() {
     await tester.pumpWidget(const PacketFlowApp());
 
     // Verify that app title / canvas text is present.
-    expect(find.text('PacketFlow - Mobile Network Simulator'), findsOneWidget);
+    expect(find.text('PacketFlow • Network Simulator'), findsOneWidget);
   });
 }
+
 
